@@ -16,14 +16,14 @@
   "model": "mistral-llm-assistant (authored bundle, vibe session 2026-11-12)"
  },
  "harness": {
-  "subagent_pid": 1564,
+  "subagent_pid": 259,
   "deterministic": true,
-  "input_digest": "78bcd8239bd4441eafae3047ccd02e38461caf923d1ff7f496d5af79f23b4e7f"
+  "input_digest": "958581550630799f686a31e1d7035d389b5c70dc6530ca4ee218eca937296e44"
  },
  "criteria": {
   "c01_ce_marking_and_eu_doc": {
    "status": "not_applicable",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -35,7 +35,7 @@
   },
   "c02_known_vulnerabilities": {
    "status": "pending_evidence",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed. Upstream evidence pending collection for a firm conclusion on this criterion.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap. Upstream evidence pending collection for a firm conclusion on this criterion.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -47,7 +47,7 @@
   },
   "c03_security_patches_available": {
    "status": "not_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -59,7 +59,7 @@
   },
   "c04_vulnerability_disclosure_process": {
    "status": "partially_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -71,7 +71,7 @@
   },
   "c05_risk_assessment": {
    "status": "satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed. highest-risk component in the SBOM: stale upstream plus untrusted-input exposure.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap. high maintenance risk, low exploit impact: no cross-user or server exposure; risk concentrates in the absence of any patch path. Replacement (html-to-image / modern-screenshot) is a small, one-call-site change recommended on maintainability grounds, not urgency.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -82,8 +82,8 @@
    ]
   },
   "c06_additional_cybersecurity_testing": {
-   "status": "satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "status": "partially_satisfied",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap. no additional security testing warranted given the bounded surface; a functional regression test on the cropper modal suffices.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -95,7 +95,7 @@
   },
   "c07_technical_verification": {
    "status": "satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -107,7 +107,7 @@
   },
   "c08_support_period": {
    "status": "not_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -119,7 +119,7 @@
   },
   "c09_recent_maintenance_activity": {
    "status": "not_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -131,7 +131,7 @@
   },
   "c10_oss_stewardship": {
    "status": "partially_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -143,7 +143,7 @@
   },
   "c11_security_by_design_indicators": {
    "status": "partially_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -155,7 +155,7 @@
   },
   "c12_regular_patch_publication": {
    "status": "not_satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",
@@ -167,7 +167,7 @@
   },
   "c13_intended_use_alignment": {
    "status": "satisfied",
-   "rationale": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed. intended use is technically as-designed, but the maintenance posture makes continuing this use inadvisable.",
+   "rationale": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
    "evidence_refs": [
     "evidence/evidence.json#npm/dom-to-image",
     "sbom/immich-top-level.cdx.json#pkg:npm/dom-to-image@2.6.0",

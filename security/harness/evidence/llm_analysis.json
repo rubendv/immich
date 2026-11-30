@@ -325,7 +325,7 @@
    "c03_security_patches_available": "not_satisfied",
    "c04_vulnerability_disclosure_process": "partially_satisfied",
    "c05_risk_assessment": "satisfied",
-   "c06_additional_cybersecurity_testing": "satisfied",
+   "c06_additional_cybersecurity_testing": "partially_satisfied",
    "c07_technical_verification": "satisfied",
    "c08_support_period": "not_satisfied",
    "c09_recent_maintenance_activity": "not_satisfied",
@@ -334,10 +334,10 @@
    "c12_regular_patch_publication": "not_satisfied",
    "c13_intended_use_alignment": "satisfied"
   },
-  "assessment": "Unmaintained since April 2024 with no release cadence and no disclosure channel, yet it renders user-influenced DOM in the product: replace it; patch capability cannot be presumed.",
+  "assessment": "Unmaintained since April 2024 with no release cadence or disclosure channel. Exploit impact is bounded: single call site (profile-image cropper) serializing the acting user's own crop preview in their own browser tab; realistic worst case is self-inflicted tab DoS or a corrupt PNG. The verdict is driven by unpatchability, not exploitability: a future bug (e.g. a Safari foreignObject regression) would have no upstream fix, and replacement is cheap.",
   "criterion_notes": {
-   "c13_intended_use_alignment": "intended use is technically as-designed, but the maintenance posture makes continuing this use inadvisable.",
-   "c05_risk_assessment": "highest-risk component in the SBOM: stale upstream plus untrusted-input exposure."
+   "c05_risk_assessment": "high maintenance risk, low exploit impact: no cross-user or server exposure; risk concentrates in the absence of any patch path. Replacement (html-to-image / modern-screenshot) is a small, one-call-site change recommended on maintainability grounds, not urgency.",
+   "c06_additional_cybersecurity_testing": "no additional security testing warranted given the bounded surface; a functional regression test on the cropper modal suffices."
   }
  },
  "npm/qrcode": {

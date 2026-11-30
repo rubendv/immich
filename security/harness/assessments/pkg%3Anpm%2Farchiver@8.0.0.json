@@ -16,9 +16,9 @@
   "model": "mistral-llm-assistant (authored bundle, vibe session 2026-11-12)"
  },
  "harness": {
-  "subagent_pid": 1549,
+  "subagent_pid": 244,
   "deterministic": true,
-  "input_digest": "81e4d6d87eb7155e261c9e87f38a6608a2b7cc9f002ba6c501bc1ea60f0513ff"
+  "input_digest": "f9d5bc6a3d5b7270de734ec512876b2709ebf4deeacf691f5944c7d91fd14f1d"
  },
  "criteria": {
   "c01_ce_marking_and_eu_doc": {

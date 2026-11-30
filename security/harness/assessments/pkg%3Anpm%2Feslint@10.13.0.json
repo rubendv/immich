@@ -18,9 +18,9 @@
   "kind": "rules"
  },
  "harness": {
-  "subagent_pid": 1575,
+  "subagent_pid": 270,
   "deterministic": true,
-  "input_digest": "b901553505da84196842e3b0d908696d83ebe259c7a0039f8d5b83da05a99b37"
+  "input_digest": "92893935a12a5e732149b7af49d1973309aea84d32d2592f423a5878a222dec9"
  },
  "criteria": {
   "c01_ce_marking_and_eu_doc": {
